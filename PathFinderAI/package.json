@@ -1,0 +1,10 @@
+{
+  "name": "pathfinder-ai",
+  "private": true,
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "dev": "concurrently -n BACKEND,FRONTEND -c green,blue \"npm:dev -w backend\" \"npm:dev -w frontend\""
+  },
+  "devDependencies": { "concurrently": "^9.0.1" }
+}
+
